@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090817">
+  <title>Quartz Harmonics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="masthead">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <div>
+          <h1>Quartz Harmonics</h1>
+          <p>THE CARILLON OF THE DEEP</p>
+        </div>
+      </div>
+      <div class="header-note">A CRYSTAL CAVE PUZZLE</div>
+    </header>
+
+    <section class="game-frame" aria-label="Quartz Harmonics game">
+      <canvas id="game" width="1000" height="600" aria-label="Game canvas"></canvas>
+      <div class="canvas-caption">
+        <span>LISTEN CLOSELY. THE CAVE REMEMBERS EVERY NOTE.</span>
+        <span id="audio-status">SOUND ON</span>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Move with <kbd>A</kbd><kbd>D</kbd> or <kbd>←</kbd><kbd>→</kbd> · Jump with <kbd>W</kbd>, <kbd>↑</kbd> or <kbd>SPACE</kbd></span>
+      <span>STRIKE TRUE, FIND HARMONY</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
